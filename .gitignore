@@ -165,6 +165,8 @@ android/capacitor-cordova-android-plugins/build/
 ios/Pods/
 ios/build/
 ios/DerivedData/
+
+# Others
 other/
 images/
 images.json
